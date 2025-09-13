@@ -1,0 +1,4 @@
+﻿  Superamrket System.cpp
+C:\Users\youse\source\repos\Superamrket System\Superamrket System\Superamrket System.cpp(232,73): warning C4305: 'initializing': truncation from 'double' to 'float'
+C:\Users\youse\source\repos\Superamrket System\Superamrket System\Superamrket System.cpp(236,80): warning C4305: 'initializing': truncation from 'double' to 'float'
+  Superamrket System.vcxproj -> C:\Users\youse\source\repos\Superamrket System\x64\Debug\Superamrket System.exe
